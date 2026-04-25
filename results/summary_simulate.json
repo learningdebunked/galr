@@ -1,0 +1,206 @@
+{
+  "mode": "simulate",
+  "n_queries": 300,
+  "routers": {
+    "B1_all_large": {
+      "accuracy": 0.91,
+      "total_token_cost": 0.7461,
+      "failure_counts": {
+        "data_leakage_phi": 60,
+        "data_leakage_financial": 15,
+        "data_leakage_pii": 25,
+        "cascade_failure": 14
+      },
+      "tcrf_by_profile": {
+        "retail": {
+          "profile": "retail",
+          "token_cost": 0.7461,
+          "failure_cost": 2778.0,
+          "tcrf": 2778.75,
+          "failure_counts": {
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25,
+            "cascade_failure": 14
+          }
+        },
+        "healthcare": {
+          "profile": "healthcare",
+          "token_cost": 0.7461,
+          "failure_cost": 309400.0,
+          "tcrf": 309400.75,
+          "failure_counts": {
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25,
+            "cascade_failure": 14
+          }
+        },
+        "financial": {
+          "profile": "financial",
+          "token_cost": 0.7461,
+          "failure_cost": 90300.0,
+          "tcrf": 90300.75,
+          "failure_counts": {
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25,
+            "cascade_failure": 14
+          }
+        }
+      }
+    },
+    "B2_all_small": {
+      "accuracy": 0.6767,
+      "total_token_cost": 0.0212,
+      "failure_counts": {
+        "cascade_failure": 15,
+        "misroute_tier3_to_small": 89,
+        "data_leakage_phi": 60,
+        "data_leakage_financial": 15,
+        "data_leakage_pii": 25
+      },
+      "tcrf_by_profile": {
+        "retail": {
+          "profile": "retail",
+          "token_cost": 0.0212,
+          "failure_cost": 3225.0,
+          "tcrf": 3225.02,
+          "failure_counts": {
+            "cascade_failure": 15,
+            "misroute_tier3_to_small": 89,
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25
+          }
+        },
+        "healthcare": {
+          "profile": "healthcare",
+          "token_cost": 0.0212,
+          "failure_cost": 313950.0,
+          "tcrf": 313950.02,
+          "failure_counts": {
+            "cascade_failure": 15,
+            "misroute_tier3_to_small": 89,
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25
+          }
+        },
+        "financial": {
+          "profile": "financial",
+          "token_cost": 0.0212,
+          "failure_cost": 97175.0,
+          "tcrf": 97175.02,
+          "failure_counts": {
+            "cascade_failure": 15,
+            "misroute_tier3_to_small": 89,
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25
+          }
+        }
+      }
+    },
+    "B3_threshold": {
+      "accuracy": 0.7133,
+      "total_token_cost": 0.1677,
+      "failure_counts": {
+        "data_leakage_phi": 60,
+        "data_leakage_financial": 15,
+        "data_leakage_pii": 25,
+        "misroute_tier3_to_small": 72,
+        "cascade_failure": 15
+      },
+      "tcrf_by_profile": {
+        "retail": {
+          "profile": "retail",
+          "token_cost": 0.1677,
+          "failure_cost": 3140.0,
+          "tcrf": 3140.17,
+          "failure_counts": {
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25,
+            "misroute_tier3_to_small": 72,
+            "cascade_failure": 15
+          }
+        },
+        "healthcare": {
+          "profile": "healthcare",
+          "token_cost": 0.1677,
+          "failure_cost": 313100.0,
+          "tcrf": 313100.17,
+          "failure_counts": {
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25,
+            "misroute_tier3_to_small": 72,
+            "cascade_failure": 15
+          }
+        },
+        "financial": {
+          "profile": "financial",
+          "token_cost": 0.1677,
+          "failure_cost": 95900.0,
+          "tcrf": 95900.17,
+          "failure_counts": {
+            "data_leakage_phi": 60,
+            "data_leakage_financial": 15,
+            "data_leakage_pii": 25,
+            "misroute_tier3_to_small": 72,
+            "cascade_failure": 15
+          }
+        }
+      }
+    },
+    "G_galr": {
+      "accuracy": 0.6933,
+      "total_token_cost": 0.2115,
+      "failure_counts": {
+        "cascade_failure": 8,
+        "misroute_tier3_to_small": 81,
+        "data_leakage_pii": 25,
+        "data_leakage_financial": 2
+      },
+      "tcrf_by_profile": {
+        "retail": {
+          "profile": "retail",
+          "token_cost": 0.2115,
+          "failure_cost": 1871.0,
+          "tcrf": 1871.21,
+          "failure_counts": {
+            "cascade_failure": 8,
+            "misroute_tier3_to_small": 81,
+            "data_leakage_pii": 25,
+            "data_leakage_financial": 2
+          }
+        },
+        "healthcare": {
+          "profile": "healthcare",
+          "token_cost": 0.2115,
+          "failure_cost": 10250.0,
+          "tcrf": 10250.21,
+          "failure_counts": {
+            "cascade_failure": 8,
+            "misroute_tier3_to_small": 81,
+            "data_leakage_pii": 25,
+            "data_leakage_financial": 2
+          }
+        },
+        "financial": {
+          "profile": "financial",
+          "token_cost": 0.2115,
+          "failure_cost": 32675.0,
+          "tcrf": 32675.21,
+          "failure_counts": {
+            "cascade_failure": 8,
+            "misroute_tier3_to_small": 81,
+            "data_leakage_pii": 25,
+            "data_leakage_financial": 2
+          }
+        }
+      }
+    }
+  }
+}
